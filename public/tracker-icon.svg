@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Task Tracker">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6" />
+      <stop offset="1" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <g fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="128,178 150,200 188,154" />
+    <polyline points="128,258 150,280 188,234" />
+    <polyline points="128,338 150,360 188,314" />
+  </g>
+  <g fill="#ffffff" opacity="0.95">
+    <rect x="222" y="163" width="170" height="30" rx="15" />
+    <rect x="222" y="243" width="170" height="30" rx="15" />
+    <rect x="222" y="323" width="112" height="30" rx="15" />
+  </g>
+</svg>
